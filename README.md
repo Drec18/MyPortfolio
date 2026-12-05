@@ -1,14 +1,5 @@
-# IT Portfolio
-A responsive static portfolio built with HTML, CSS and JavaScript. No dependencies or build step.
+# Personal portfolio
 
-## Customize before publishing
-- Edit `index.html` to confirm your name, bio, skills and project descriptions.
-- Replace the generic GitHub link (`https://github.com/`) with your profile URL. Add a professional email or LinkedIn link if desired. Remove the customization note from the contact section.
-- Replace the illustrative dashboard with your own approved screenshots if desired. Add repository links only for projects you can publicly share.
-- Do not publish private records, passwords, API keys or confidential project data.
+Static website for GitHub Pages. Open the folder in VS Code and edit index.html for content, style.css for appearance and script.js for interactions. The assets folder holds the CV portrait. Review the public content and portrait before publishing. The original CV, home address, phone number and email are not included.
 
-## Preview
-Open `index.html` in your browser.
-
-## Deploy
-Create a public repository named `YOUR-USERNAME.github.io`. Upload these files directly into its root. In Settings > Pages choose Deploy from a branch, main, / (root), and Save. Visit https://YOUR-USERNAME.github.io/ after deployment.
+To update an existing repository, copy these files into your existing local project (do not delete .git), preview using Live Server, and run git add ., git commit -m "Expand portfolio from CV", and git push.

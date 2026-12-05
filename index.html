@@ -15,10 +15,8 @@
 <body>
 <header>
 <nav class="wrap">
-<a class="logo" href="#home">
-     &lt;DC /&gt;
-    </a>
-<button aria-expanded="false" aria-label="Toggle navigation" id="menu">
+<a class="logo" href="#home">DC / PORTFOLIO</a>
+<button aria-controls="links" aria-expanded="false" aria-label="Toggle navigation" id="menu">
      ☰
     </button>
 <div id="links">
@@ -54,13 +52,7 @@
 </span>
       IT STUDENT · BUSINESS ANALYTICS
      </p>
-<h1>
-      Hi, I’m Dave.
-      <br/>
-<span>
-       I build with purpose.
-      </span>
-</h1>
+<h1>Turning ideas into <mark>digital solutions.</mark></h1>
 <p class="intro">
       Dave Rhainier Esperanza Conde — BS Information Technology student at Laguna University, specializing in Business Analytics. Interested in software development, data analysis and practical business solutions.
      </p>
@@ -73,30 +65,8 @@
       </a>
 </div>
 </div>
-<div class="terminal">
-<div class="terminal-top">
-<i>
-</i>
-<i>
-</i>
-<i>
-</i>
-<span>
-       profile.js
-      </span>
-</div>
-<pre><code><span class="muted">// Always learning, always building</span>
-<span class="purple">const</span> developer = {
-  focus: <span class="green">'IT &amp; Analytics'</span>,
-  interests: [
-    <span class="green">'Web development'</span>,
-    <span class="green">'Data visualization'</span>,
-    <span class="green">'Business solutions'</span>
-  ],
-  mindset: <span class="green">'Keep improving'</span>
-};</code></pre>
-</div>
-</section>
+<figure class="hero-portrait"><img alt="Professional portrait" height="145" src="assets/profile.jpeg" width="145"/><figcaption><strong>Dave Rhainier E. Conde</strong><span>IT • Business Analytics</span></figcaption></figure>
+</section><section aria-label="Experience highlights" class="wrap metrics"><div><strong>120</strong><span>Team members managed</span></div><div><strong>4</strong><span>Previous professional roles</span></div><div><strong>7</strong><span>Seminars &amp; training</span></div></section>
 <section class="wrap section" id="about">
 <p class="eyebrow">
      01 / ABOUT
@@ -114,9 +84,7 @@
       </p>
 </div>
 <div class="profile-facts"><img alt="Professional profile portrait" class="profile-photo" height="145" src="assets/profile.jpeg" width="145"/>
-<h3>
-       
-      </h3>
+<h3>Quick facts</h3>
 <dl>
 <dt>
         Name
@@ -338,33 +306,7 @@
      Projects
     </h2>
 <div class="project">
-<div class="project-art">
-<div class="mock">
-<div class="mock-head">
-        Revenue overview
-        <span>
-         ▥
-        </span>
-</div>
-<div class="bars">
-<i style="--h:35%">
-</i>
-<i style="--h:58%">
-</i>
-<i style="--h:44%">
-</i>
-<i style="--h:80%">
-</i>
-<i style="--h:65%">
-</i>
-<i style="--h:95%">
-</i>
-</div>
-<small>
-        Illustrative dashboard concept
-       </small>
-</div>
-</div>
+<div class="project-art"><a href="https://chatalinakitchen.com/" rel="noopener noreferrer" target="_blank"><img alt="Chatalina’s Kitchen website homepage" class="project-image" loading="lazy" src="assets/chatalina-homepage.webp"/></a></div>
 <div class="project-copy">
 <p class="eyebrow">
        CAPSTONE · PROJECT LEADER
@@ -375,7 +317,7 @@
 <p>
        Web-based reservation and online ordering system with revenue analytics and customer purchase tracking. Designed to support restaurant operations through ordering, reservations, inventory and sales monitoring.
       </p>
-<div class="tags">
+<h4>Key features</h4><ul class="project-features"><li>Online ordering and table reservations</li><li>Point of Sale and kitchen management</li><li>Inventory and sales monitoring</li><li>Revenue analytics and customer purchase tracking</li><li>Customer mobile application</li></ul><h4>My role</h4><p>Project leader, coordinating team activities and contributing to system planning, development, testing and documentation.</p><h4>Technologies used</h4><div class="tags">
 <span>
         Python
        </span>
@@ -392,8 +334,45 @@
         PostgreSQL
        </span>
 </div>
+<a class="button" href="https://chatalinakitchen.com/" rel="noopener noreferrer" target="_blank">Visit live website ↗</a></div>
 </div>
-</div>
+<section class="capstone-showcase" aria-labelledby="gallery-title">
+<p class="eyebrow">CAPSTONE / SYSTEM WALKTHROUGH</p>
+<h3 id="gallery-title">Explore the system</h3>
+<p>Five views of our capstone project. Select any screenshot to enlarge it.</p>
+<div class="capstone-gallery">
+<figure class="gallery-item">
+<a class="gallery-preview" href="assets/chatalina-homepage.webp" target="_blank" rel="noopener" data-gallery aria-label="Enlarge Website Homepage"><img src="assets/chatalina-homepage.webp" alt="Website Homepage" loading="lazy"><span class="zoom-label">View screenshot ↗</span></a>
+<figcaption><h4>Website Homepage</h4><p>Public-facing website for browsing the restaurant and accessing its services.</p></figcaption>
+</figure>
+<figure class="gallery-item">
+<a class="gallery-preview" href="assets/chatalina-kds.webp" target="_blank" rel="noopener" data-gallery aria-label="Enlarge Kitchen Display System (KDS)"><img src="assets/chatalina-kds.webp" alt="Kitchen Display System (KDS)" loading="lazy"><span class="zoom-label">View screenshot ↗</span></a>
+<figcaption><h4>Kitchen Display System (KDS)</h4><p>Live kitchen queue with pending, cooking and ready order statuses.</p></figcaption>
+</figure>
+<figure class="gallery-item">
+<a class="gallery-preview" href="assets/chatalina-pos.webp" target="_blank" rel="noopener" data-gallery aria-label="Enlarge Point of Sale (POS)"><img src="assets/chatalina-pos.webp" alt="Point of Sale (POS)" loading="lazy"><span class="zoom-label">View screenshot ↗</span></a>
+<figcaption><h4>Point of Sale (POS)</h4><p>Cashier interface for dine-in and take-out orders, stock availability and transaction totals.</p></figcaption>
+</figure>
+<figure class="gallery-item">
+<a class="gallery-preview" href="assets/chatalina-dashboard.webp" target="_blank" rel="noopener" data-gallery aria-label="Enlarge Net Profit Dashboard"><img src="assets/chatalina-dashboard.webp" alt="Net Profit Dashboard" loading="lazy"><span class="zoom-label">View screenshot ↗</span></a>
+<figcaption><h4>Net Profit Dashboard</h4><p>Financial overview with revenue, net profit, margins and trend visualization.</p></figcaption>
+</figure>
+<figure class="gallery-item mobile-view">
+<a class="gallery-preview" href="assets/chatalina-mobile.webp" target="_blank" rel="noopener" data-gallery aria-label="Enlarge Customer Mobile Application"><img src="assets/chatalina-mobile.webp" alt="Customer Mobile Application" loading="lazy"><span class="zoom-label">View screenshot ↗</span></a>
+<figcaption class="mobile-description">
+<p class="eyebrow">CAPSTONE · MOBILE DEVELOPMENT</p>
+<h4>Customer Mobile Application</h4>
+<p>A convenient mobile experience for restaurant customers, bringing the menu and ordering services together in one interface.</p>
+<ul class="project-features">
+<li>Browse meals and customer favorites</li>
+<li>Search the menu and place orders</li>
+<li>Explore promotions and offers</li>
+<li>Access orders and customer profiles</li>
+</ul>
+<p class="small">Select the phone screenshot to view it at full size.</p>
+</figcaption>
+</figure>
+</div></section>
 <div class="grid project-grid">
 <article>
 <p class="eyebrow">
@@ -702,23 +681,29 @@
 </div>
 </section>
 <section class="wrap section" id="contact">
-<div class="contact">
-<p class="eyebrow">
-      07 / CONTACT
-     </p>
-<h2>
-      Let's build something together.
-     </h2>
-<p>
-      Open to internship opportunities, collaboration, and professional connections.
-     </p>
-<a class="button" href="https://github.com/Drec18" id="github">
-      GitHub ↗
-     </a>
-<p class="small">
-      Connect with me on GitHub for projects and professional inquiries.
-     </p>
-</div>
+    <div class="contact">
+        <p class="eyebrow">07 / CONTACT</p>
+        <h2>Let's connect.</h2>
+        <p>Open to internship opportunities, professional connections, and project collaborations.</p>
+        <div class="contact-grid">
+            <a class="contact-card" href="mailto:rhainierconde@gmail.com">
+                <span class="contact-icon" aria-hidden="true">✉</span>
+                <div><span class="contact-label">Email Address</span><strong>rhainierconde@gmail.com</strong></div>
+            </a>
+            <a class="contact-card" href="tel:+639108630675">
+                <span class="contact-icon" aria-hidden="true">☎</span>
+                <div><span class="contact-label">Mobile Number</span><strong>0910 863 0675</strong></div>
+            </a>
+            <a class="contact-card" id="github" href="https://github.com/Drec18" target="_blank" rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true">&lt;/&gt;</span>
+                <div><span class="contact-label">GitHub</span><strong>github.com/Drec18</strong></div>
+            </a>
+        </div>
+        <div class="contact-actions">
+            <a class="button" href="mailto:rhainierconde@gmail.com">Send me an email ↗</a>
+            <a class="button secondary" href="tel:+639108630675">Call me</a>
+        </div>
+    </div>
 </section>
 </main>
 <footer class="wrap">
@@ -733,5 +718,6 @@
     Back to top ↑
    </a>
 </footer>
+<dialog id="gallery-dialog" aria-labelledby="gallery-caption"><div class="lightbox-head"><p id="gallery-caption"></p><button type="button" id="gallery-close" aria-label="Close screenshot">×</button></div><img id="gallery-full" alt=""><div class="lightbox-controls"><button type="button" id="gallery-prev">← Previous</button><span id="gallery-count"></span><button type="button" id="gallery-next">Next →</button></div></dialog>
 </body>
 </html>

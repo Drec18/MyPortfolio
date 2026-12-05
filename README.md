@@ -1,5 +1,11 @@
-# Personal portfolio
+# Portfolio v4.2
 
-Static website for GitHub Pages. Open the folder in VS Code and edit index.html for content, style.css for appearance and script.js for interactions. The assets folder holds the CV portrait. Review the public content and portrait before publishing. The original CV, home address, phone number and email are not included.
+Gray / Silver / Yellow portfolio with full-color portrait and five capstone screenshots.
 
-To update an existing repository, copy these files into your existing local project (do not delete .git), preview using Live Server, and run git add ., git commit -m "Expand portfolio from CV", and git push.
+Copy the contents into your existing MyPortfolio folder, preserving .git and any other personal files. Preview index.html with Live Server, then commit and push.
+
+Review the dashboard screenshot for confidential restaurant financial information and obtain approval or replace with a demo-data screenshot before publishing.
+
+Mobile app showcase preserves the full portrait screenshot in a phone-style frame.
+
+Public contact cards include email, phone and GitHub links. Review before publishing.

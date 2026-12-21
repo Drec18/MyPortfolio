@@ -9,3 +9,6 @@ Review the dashboard screenshot for confidential restaurant financial informatio
 Mobile app showcase preserves the full portrait screenshot in a phone-style frame.
 
 Public contact cards include email, phone and GitHub links. Review before publishing.
+
+## Python Flask academic project
+A static interface demonstration is available at `projects/flask-login/index.html`. It does not run Flask or authenticate users. The original background is represented by a still frame. No virtual environment or executable Python backend is published.

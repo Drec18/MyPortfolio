@@ -1,4 +1,4 @@
-# Portfolio v4.4
+# Portfolio v4.5
 
 Gray / Silver / Yellow portfolio with full-color portrait and five capstone screenshots.
 
@@ -13,5 +13,5 @@ Public contact cards include email, phone and GitHub links. Review before publis
 ## Python Flask academic project
 A static interface demonstration is available at `projects/flask-login/index.html`. It does not run Flask or authenticate users. The original background is represented by a still frame. No virtual environment or executable Python backend is published.
 
-## Final Project live application
-After deploying Final_Project_GitHub_Ready on Render, open projects/final-project/config.js and replace the empty string with the actual HTTPS public URL. Commit and push. The project card opens a dedicated detail page and its live button opens the Flask login in a new tab. Until configured, the page clearly shows that the live link is pending.
+## Full-stack projects
+The existing Portfolio Management System uses its current Render URL. Thrifty Road is a separate project showcase; its live demo is pending. Do not upload the original car rental ZIP, SQL data or private uploads to this repository.
